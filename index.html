@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Throwdown • Rock Paper Scissors</title>
+    <link rel="stylesheet" href="css/game.css" />
+    <link rel="stylesheet" href="css/arena.css" />
+    <script defer src="js/rules.js"></script>
+    <script defer src="js/animation.js"></script>
+    <script defer src="js/game.js"></script>
+    <script defer src="js/controls.js"></script>
+  </head>
+  <body>
+    <main>
+      <header><b>✳ &nbsp; THROW CLUB</b><span>SOLO ARCADE</span></header>
+      <section class="title">
+        <div>
+          <small>ROCK / PAPER / SCISSORS</small>
+          <h1>Throwdown<span>.</span></h1>
+        </div>
+        <b class="target">First to 5</b>
+      </section>
+      <section class="arena" aria-label="Match arena">
+        <article>
+          <label>PLAYER 01</label><strong id="playerScore">0</strong
+          ><i aria-hidden="true" id="player">✊</i><b>You</b>
+        </article>
+        <em>VS</em>
+        <article>
+          <label>COMPUTER</label><strong id="cpuScore">0</strong
+          ><i aria-hidden="true" id="cpu">✊</i><b>CPU</b>
+        </article>
+      </section>
+      <div class="status" role="status">
+        <small id="round">ROUND 01</small
+        ><span id="message">Choose your opening throw.</span>
+      </div>
+      <section class="moves" aria-label="Choose your throw">
+        <button data-move="0"><kbd>1</kbd>✊ <b>Rock</b></button
+        ><button data-move="1"><kbd>2</kbd>✋ <b>Paper</b></button
+        ><button data-move="2"><kbd>3</kbd>✌️ <b>Scissors</b></button>
+      </section>
+      <footer>
+        <span
+          >Rock crushes scissors · Paper covers rock · Scissors cut paper</span
+        ><button id="reset">↻ Restart match</button>
+      </footer>
+    </main>
+  </body>
+</html>

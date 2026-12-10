@@ -1,0 +1,108 @@
+.arena {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  position: relative;
+  overflow: hidden;
+  border: 2px solid;
+  border-radius: 18px;
+}
+.arena article {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  background-color: #c7dc89;
+  background-image: radial-gradient(#20242128 1px, transparent 1px);
+  background-size: 9px 9px;
+  padding: 16px clamp(12px, 3vw, 32px);
+}
+article + article {
+  border-left: 2px solid;
+  background-color: #f5a07d !important;
+}
+article strong {
+  font: 900 28px monospace;
+}
+article i,
+article b {
+  grid-column: span 2;
+  text-align: center;
+}
+article i {
+  font: normal clamp(66px, 10vw, 112px)/1.4 sans-serif;
+  filter: drop-shadow(2px 6px 0 #34302528);
+}
+article b {
+  font-size: 20px;
+}
+em {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) rotate(-8deg);
+  padding: 9px;
+  font-weight: 900;
+}
+.status {
+  justify-content: flex-start;
+  margin: 22px 0 14px;
+  font-weight: bold;
+}
+.status small {
+  white-space: nowrap;
+  border-right: 1px solid;
+  padding-right: 12px;
+}
+.moves {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+button {
+  color: inherit;
+  cursor: pointer;
+}
+.moves button {
+  display: grid;
+  justify-items: center;
+  position: relative;
+  background: #fffdf7;
+  border: 2px solid;
+  border-radius: 12px;
+  padding: 12px 4px;
+  font-size: 36px;
+  box-shadow: 0 4px #202421;
+}
+.moves b {
+  font-size: 16px;
+}
+kbd {
+  position: absolute;
+  left: 8px;
+  top: 8px;
+  color: #686c63;
+}
+.moves button:hover:enabled {
+  background: #e6edcf;
+}
+.moves button:active:enabled {
+  transform: translateY(3px);
+  box-shadow: none;
+}
+button:focus-visible {
+  outline: 3px solid #2758b1;
+  outline-offset: 3px;
+}
+footer {
+  margin-top: 26px;
+  border-top: 1px solid #aaa99c;
+  padding: 16px 0;
+  color: #51554d;
+  font-size: 13px;
+}
+footer button {
+  background: none;
+  border: 0;
+  text-decoration: underline;
+  font-weight: bold;
+  white-space: nowrap;
+}
